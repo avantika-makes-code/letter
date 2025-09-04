@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fff5f5, #ffe6e6);
+  font-family: 'Dancing Script', cursive;
+}
+
+/* Envelope */
+.envelope {
+  position: relative;
+  width: 220px;
+  height: 140px;
+  background: #ffb6c1;
+  cursor: pointer;
+  perspective: 1000px;
+}
+
+.flap {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 110px solid transparent;
+  border-right: 110px solid transparent;
+  border-bottom: 70px solid #ff8fab;
+  top: 0;
+  left: 0;
+  transform-origin: top;
+  transition: transform 1s ease;
+}
+
+.pocket {
+  position: absolute;
+  width: 220px;
+  height: 70px;
+  background: #ffb6c1;
+  bottom: 0;
+  left: 0;
+}
+
+/* Letter */
+.letter {
+  position: absolute;
+  width: 900px;
+  height: 600px;
+  background: url('https://www.transparenttextures.com/patterns/old-wall.png');
+  background-color: #fff9f0;
+  background-blend-mode: multiply;
+  border: 2px solid #d4b996;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  font-family: 'Dancing Script', cursive;
+  font-size: 20px;
+  line-height: 1.6;
+  transform: translateY(100vh);
+  opacity: 0;
+  transition: transform 2s ease, opacity 2s ease;
+}
+
+.letter.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.letter-content {
+  white-space: pre-line;
+  font-family: 'Great Vibes', cursive;
+  font-size: 26px;
+  color: #3a2e2e;
+}
+
+.warning {
+  font-family: 'Arial Black', Arial, sans-serif !important; /* force different font */
+  font-size: 18px;
+  color: #b30000;
+  font-weight: bold;
+  background: #ffe6e6;   /* light pink highlight */
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: block;
+  margin: 15px 0;
+}
+
